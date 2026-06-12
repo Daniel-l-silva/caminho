@@ -1,0 +1,318 @@
+@charset "UTF-8";
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+@import url('https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Bubbler+One&display=swap');
+
+:root {
+    --cor0: #73570286;
+    --cor1: #d9a40754;
+    --cor2: #735a2c71;
+    --cor3: #f2c77775;
+    --cor4: #bf9d733f;
+
+    --font1: "Bubbler One", sans-serif;
+    --font2: "Bebas Neue", sans-serif;
+}
+
+body {
+
+    background-image: url(../caminho/fotos/cruz\ esquerda.jpg );
+    background-repeat: no-repeat;
+    background-size: 150%;
+    background-attachment: fixed;
+    background-position: center;
+}
+
+body {
+    display: grid;
+    grid-template-columns: 80px 1fr 80px;
+    grid-template-rows: 1fr 115px 780px115px;
+}
+
+body>header {
+    display: grid;
+    grid-column: span 3;
+    grid-row: 1;
+
+
+
+}
+
+header {
+    display: flex;
+    flex-direction: column;
+    justify-items: center;
+    background-image: linear-gradient(to bottom, var(--cor4), var(--cor3));
+    margin: 6px;
+    margin-top: 19px;
+    margin-bottom: 10px;
+    width: 98vw;
+    height: 25vh;
+    border-radius: 7px 7px 0px 0px;
+    backdrop-filter: blur(13px);
+
+}
+
+nav {
+    display: grid;
+    grid-row: 2;
+    grid-column: span 3;
+
+
+}
+
+nav {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: var(--cor4);
+    position: absolute;
+    top: 28.7mm;
+    left: 0.0%;
+    width: 98vw;
+    height: 6vh;
+    border-radius: 0rem 0rem 7px 7px;
+    backdrop-filter: blur(13px);
+    box-shadow: 0px 5px 25px 0px rgba(0, 0, 0, 0.45);
+
+}
+
+#menu nav ul {
+    list-style: none;
+    display: flex;
+    gap: 60px;
+    font-size: 1.2em;
+}
+
+header a {
+    text-decoration: none;
+    color: black;
+    font-size: 1.2em;
+    font-weight: bold;
+}
+
+header a:hover {
+    color: black;
+    background-color: var(--cor4);
+    border-radius: 5px;
+    padding: 5px 5px;
+    transition: all 0.3s ease-in-out;
+}
+
+.link .legenda {
+    visibility: hidden;
+    opacity: 0;
+    width: max-content;
+    background-color: #333;
+    color: #fff;
+    text-align: center;
+    border-radius: 6px;
+    padding: 6px 12px;
+    position: absolute;
+    z-index: 10;
+    bottom: 98%;
+    /* Posiciona a legenda em cima do ícone */
+    left: 43%;
+    transform: translateX(-50%);
+    transition: opacity 0.3s ease, visibility 0.3s ease;
+    /* Transição suave */
+    font-size: 14px;
+}
+
+.link .legenda::after {
+    content: "";
+    position: absolute;
+    top: 100%;
+    /* Seta na base da legenda */
+    left: 50%;
+    margin-left: -25px;
+    border-width: 5px;
+    border-style: solid;
+    border-color: #333 transparent transparent transparent;
+}
+
+.link:hover .legenda {
+    visibility: visible;
+    opacity: 1;
+}
+
+.icone-audio-container {
+    position: relative;
+    display: inline-block;
+    cursor: pointer;
+    font-size: 30px;
+    /* Tamanho do ícone */
+}
+
+/* Esconde a legenda por padrão e define a transição */
+.legenda-tooltip {
+    visibility: hidden;
+    opacity: 0;
+    width: 120px;
+    background-color: #333;
+    color: #fff;
+    text-align: center;
+    border-radius: 6px;
+    padding: 5px 0;
+    position: absolute;
+    z-index: 1;
+    bottom: 125%;
+    /* Posiciona a legenda acima do ícone */
+    left: 50%;
+    margin-left: -60px;
+    transition: opacity 0.3s ease;
+}
+
+/* Exibe a legenda ao passar o mouse */
+.icone-audio-container:hover .legenda-tooltip {
+    visibility: visible;
+    opacity: 1;
+}
+
+body>header>h1 {
+    font-family: var(--font1);
+    font-size: 2.0em;
+    margin-top: 30px;
+    margin-bottom: 40px;
+    text-align: center;
+    font-weight: bold;
+    color: black;
+
+
+}
+
+body>header>p {
+    text-align: center;
+
+    font: var(--font1);
+    font: 500;
+    color: black;
+    font-size: 1.2em;
+    max-width: 700px;
+    margin: auto;
+
+}
+
+main {
+    display: grid;
+    grid-column: 2;
+    grid-row: 3;
+
+
+    article {
+        background-image: linear-gradient(to bottom, var(--cor0),
+                var(--cor4));
+        padding: 35px 15px;
+        margin: 65px;
+        ;
+        width: 55em;
+        height: 65em;
+        position: absolute;
+        top: 35%;
+        left: 15%;
+        border: 1px solid black;
+        border-radius: 5px 5px 25px 25px;
+
+
+    }
+
+    h2 {
+        background-color: var(--cor4);
+        background-color: #140a0a70;
+        padding: 5px 5px;
+        margin: 55px 55px 55px 40px;
+        border-radius: 10px;
+        border: 1px solid black;
+        text-align: center;
+
+
+    }
+
+    aside>h2 {
+        background-color: #140a0a70;
+        padding: 10px 10px;
+        margin: -80px -30px 30px -30px;
+        border-radius: 10px;
+        text-align: center;
+        border-radius: 10px 10px 0px 0px;
+        box-shadow: 0px 5px 15px rgba(0, 0, 0, 0.40);
+
+
+
+    }
+
+    aside {
+        font-family: var(--font2);
+        text-align: justify;
+        font-size: 1.2cqmax;
+        line-height: 1.5em;
+    }
+
+    aside {
+
+        background-color: var(--cor0);
+        box-shadow: 5px 3px 12px 0px rgba(0, 0, 0, 0.404);
+        padding: 80px 30px;
+        margin: 30px 90px;
+        border-radius: 5px 5px;
+        line-height: 1.5em;
+    }
+
+    body>footer {
+        display: grid;
+        grid-column: 1/span 3;
+        grid-row: 4;
+    }
+
+    footer {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        flex: 1;
+        background-color: var(--cor0);
+        width: 98vh;
+        font-size: 0.8em;
+        padding: -10px 0px;
+        margin: 10vw -10px -10px -289.15px;
+        width: 98vw;
+        height: 6vh;
+        border-radius: 0px 5px 5px;
+        border: 1px solid black;
+        margin-bottom: 0px;
+
+    }
+
+    footer {
+        background-color: var(--cor0);
+        color: white;
+        font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+        text-align: center;
+        font-weight: bolder;
+        text-decoration: solid;
+    }
+
+    footer :hover {
+        background: var(--cor0);
+        color: var(--cor3);
+
+    }
+
+    footer ul a:hover {
+        background-color: var(--cor0);
+        color: var(--cor1);
+    }
+
+    a {
+        padding-inline-start: 5px;
+    }
+
+    footer a:hover {
+        background-color: #11010169;
+        color: var(--cor4);
+    }
+}

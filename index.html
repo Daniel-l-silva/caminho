@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+  <meta charset="UTF-8">
+  <link rel="shortcut icon" href="favicon-16x16.png" type="image/x-icon">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Jesus o Caminho</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="https://kit.fontawesome.com/59eaa929c5.js" crossorigin="anonymous"></script>
+</head>
+
+<body>
+  <header>
+    <h1>Não, Hoje não é o melhor dia para você
+      desistir</h1>
+    <p> Mesmo contra a vontade do mundo, jamais
+      desista de perseguir seus sonhos.
+      Lembre-se que eles são a melhor coisa vida! </p>
+
+
+    <div id="menu">
+      <nav>
+        <ul>
+          <div class="link">
+            <li><a
+                href="videos/OCEANS - Hillsong Worship (Piano instrumental cover)  Piano worship classics - The Pianist (youtube).mp3"
+                target="text-decoration: none;" class="link"><i class="fa-solid fa-headphones"
+                  style="color: rgb(1, 5, 14);"></i>
+                <span class="legenda">Ousa uma musica</span>
+              </a></li>
+          </div>
+          <div class="link">
+            <li><a href="videos/lorenzo.mp4" target="_blank"><i class="fa-brands fa-square-youtube"
+                  style="color: rgb(1, 5, 14);"></i>
+              </a></li>
+            <span class="legenda">Assista um video</span>
+          </div>
+          <li><a href="Versiculo do dia"><i class="fa-solid fa-book-bible" style="color: rgb(1, 5, 14);"></i>
+            </a></li>
+          <li><a href="oracao do dia"><i class="fa-solid fa-person-praying" style="color: rgb(1, 5, 14);"></i>
+
+            </a></li>
+        </ul>
+      </nav>
+    </div>
+    <div class="icone-audio-container">
+      <i class="fas fa-music"></i> <!-- Exemplo de ícone (FontAwesome) -->
+      <span class="legenda-tooltip"></span>
+
+      <audio id="minhaMusica"
+        src="videos/OCEANS - Hillsong Worship (Piano instrumental cover)  Piano worship classics - The Pianist (youtube).mp3"></audio>
+    </div>
+
+
+  </header>
+  <main>
+    <article class="conteudo">
+      <h2>Sera Que Alguem Pode Me
+        libetar?</h2>
+      <p>
+        Sim, <strong>Jesus Cristo</strong> éo libertador da humanidade, é Ele que nos oferece perdão, cura e libertação
+        do pecado e das suas consequências através da fé Nele,
+        <strong>Jesus</strong>, com sua morte e ressurreição, pagou o preço pelos pecados da humanidade, abrindo caminho
+        para a reconciliação com Deus e a libertação do poder do pecado e da morte, A fé em <strong>Jesus</strong> e a
+        aceitação do seu sacrifício são consideradas os meios pelos quais essa libertação é alcançada.
+        Portanto, para os cristãos, Jesus não é apenas um homem histórico, mas sim o <strong>Filho de Deus</strong>, o
+        Salvador, e a fonte de libertação espiritual.
+      </p>
+
+
+      <h2>A leitura da Bíblia em tempos difíceis é crucial</h2>
+      <p>para encontrar esperança, consolo e direção. Ela oferece
+        orientação, fortalece a fé e ajuda a superar
+        desafios
+        através do conhecimento da Palavra de Deus e da
+        prática da
+        oração. </p>
+      <aside>
+        <h2>Princípios Bíblicos sobre não
+          desistir:</h2>
+        <ul>
+          <li><strong>Perseverança:</strong></li>
+          <ul>
+            A Bíblia enfatiza a importância da
+            perseverança e da resistência diante
+            das adversidades.<a href="https://www.
+                        bibliaon.com/galatas_6/" target="_blank"> Gálatas 6:9</a>
+            diz: "E não nos cansemos de fazer o
+            bem, porque a seu tempo ceifaremos,
+            se não desfalecermos".
+          </ul>
+
+          <li><strong>Confiança em Deus:</strong></li>
+          A confiança em Deus e em suas promessas é
+          fundamental para não desistir. <a href="https://www.bibliaon.com/hebreus_10/
+                        " target="_blank">Hebreus 10:23</a>
+          afirma:
+          "Guardemos firme a confissão da nossa
+          esperança, porque fiel é o que prometeu".
+
+          <li><strong> Fé e Esperança:</strong></li>
+          A fé e a esperança em Deus são fontes de
+          força e encorajamento para não desistir.
+
+        </ul>
+        <div class="rodape">
+
+          <a href="https://www.bibliaon.com/
+                        nao_desistir/" target="_blank" rel="external">Versiculos biblicos </a>
+      </aside>
+      <footer class="rodape">
+        <p>Jesus veio nos Libertar, nos
+          Salvar, e nos Restaurar</p>
+      </footer>
+
+    </article>
+
+
+    <script>const container = document.querySelector('.icone-audio-container');
+      const musica = document.getElementById('minhaMusica');
+
+      container.addEventListener('mouseenter', () => {
+        musica.play().catch(error => {
+          console.log("O navegador bloqueou o áudio automático. Interaja com a página primeiro.");
+        });
+      });
+
+      // Opcional: Pausar a música quando o mouse sair do ícone
+      container.addEventListener('mouseleave', () => {
+        musica.pause();
+      });</script>
+</body>
+
+
+
+</main>
+
+
+</html>
